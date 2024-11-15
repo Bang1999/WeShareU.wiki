@@ -3,4 +3,4 @@
 * [시스템 아키텍처](https://github.com/STANL-2/Final/wiki/%E2%9A%99%EF%B8%8F-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 * [WBS](https://github.com/STANL-2/Final/wiki/%F0%9F%93%9D-WBS)
 * [DB 모델링](https://github.com/STANL-2/Final/wiki/%F0%9F%A7%B1-DB-%EB%AA%A8%EB%8D%B8%EB%A7%81)
-* [화면설계서](https://github.com/STANL-2/Final/wiki/%ED%99%94%EB%A9%B4%EC%84%A4%EA%B3%84%EC%84%9C)
+* [화면설계서](https://github.com/STANL-2/Final/wiki/%F0%9F%8E%A8-%ED%99%94%EB%A9%B4%EC%84%A4%EA%B3%84%EC%84%9C)
