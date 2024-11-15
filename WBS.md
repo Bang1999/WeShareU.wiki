@@ -1,4 +1,4 @@
-☘️ [WBS 바로가기](https://docs.google.com/spreadsheets/d/1zBiVLF92_Rd214KdV7xtpj3T3kWTSBVM0wK06tZUhVo/edit?usp=sharing)
+☘️ [WBS 바로가기](https://docs.google.com/spreadsheets/d/1zBiVLF92_Rd214KdV7xtpj3T3kWTSBVM0wK06tZUhVo/edit?gid=1437655380#gid=1437655380)
 <br>
 🍀 [상세일정계획(WBS).pdf](https://github.com/user-attachments/files/17750944/STANL_2.-.WBS.pdf)
 
