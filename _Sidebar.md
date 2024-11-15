@@ -1,4 +1,4 @@
-### 프로젝트 문서
+### 1차 산출물
 * [요구사항 정의서](https://github.com/STANL-2/Final/wiki/%F0%9F%90%B3-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C)
 * [시스템 아키텍처](https://github.com/STANL-2/Final/wiki/%E2%9A%99%EF%B8%8F-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 * [WBS](https://github.com/STANL-2/Final/wiki/%F0%9F%93%9D-WBS)
