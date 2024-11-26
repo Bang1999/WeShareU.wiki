@@ -1,6 +1,5 @@
-<h2>📌 프로젝트 문서</h2>
+<h2>📂 프로젝트 문서</h2>
 <details>
-    <summary><h3>📂 주요 문서</h3></summary>
     <ul>
         <li><a href="https://github.com/STANL-2/Final/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94">프로젝트 개요</a></li>
         <li><a href="https://github.com/STANL-2/Final/wiki/%EC%82%AC%EC%A0%84%EC%A1%B0%EC%82%AC">사전 조사</a></li>
@@ -16,9 +15,8 @@
     </ul>
 </details>
 
-<h2>⚙️ 프로젝트 정책</h2>
+<h2>⚙️ 프로젝트 정책 및 규칙</h2>
 <details>
-    <summary>📂 정책 및 규칙</summary>
     <ul>
         <li>자바 컨벤션</li>
         <li>커밋 메시지 컨벤션</li>
