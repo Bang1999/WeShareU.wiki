@@ -1,5 +1,5 @@
 ### 프로젝트 문서
-* [사전 조사]()
+* [사전 조사](https://github.com/STANL-2/Final/wiki/%EC%82%AC%EC%A0%84%EC%A1%B0%EC%82%AC)
 * [Domain Driven Design]()
 * [UML](https://github.com/STANL-2/Final/wiki/UML)
 * [요구사항 정의서](https://github.com/STANL-2/Final/wiki/%F0%9F%90%B3-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C)
