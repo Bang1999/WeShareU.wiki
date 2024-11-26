@@ -4,7 +4,7 @@
 * [UML](https://github.com/STANL-2/Final/wiki/UML)
 * [요구사항 정의서](https://github.com/STANL-2/Final/wiki/%F0%9F%90%B3-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C)
 * [시스템 아키텍처](https://github.com/STANL-2/Final/wiki/%E2%9A%99%EF%B8%8F-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
-* [기능 명세서]()
+* [기능 명세서](https://github.com/STANL-2/Final/wiki/%EA%B8%B0%EB%8A%A5%EB%AA%85%EC%84%B8%EC%84%9C)
 * [WBS](https://github.com/STANL-2/Final/wiki/%F0%9F%93%9D-WBS)
 * [DB 모델링](https://github.com/STANL-2/Final/wiki/%F0%9F%A7%B1-DB-%EB%AA%A8%EB%8D%B8%EB%A7%81)
 * [ERD]()
