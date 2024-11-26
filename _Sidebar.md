@@ -3,8 +3,8 @@
 <details>
 <summary> 프로젝트 문서 </summary>
 <div markdown="1">
-- a
-- b
+- [a]
+- [b]
 </div>
 </details>
 ### 프로젝트 문서
