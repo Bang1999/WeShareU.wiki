@@ -7,7 +7,6 @@
 * [기능 명세서](https://github.com/STANL-2/Final/wiki/%EA%B8%B0%EB%8A%A5%EB%AA%85%EC%84%B8%EC%84%9C)
 * [WBS](https://github.com/STANL-2/Final/wiki/%F0%9F%93%9D-WBS)
 * [DB 모델링](https://github.com/STANL-2/Final/wiki/%F0%9F%A7%B1-DB-%EB%AA%A8%EB%8D%B8%EB%A7%81)
-* [ERD]()
 * [화면설계서](https://github.com/STANL-2/Final/wiki/%F0%9F%8E%A8-%ED%99%94%EB%A9%B4%EC%84%A4%EA%B3%84%EC%84%9C)
 * [API 문서]()
 
