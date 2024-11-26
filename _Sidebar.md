@@ -1,5 +1,3 @@
-<h1>📚 Wiki Sidebar</h1>
-
 <h2>📌 프로젝트 문서</h2>
 <details>
     <summary>📂 주요 문서</summary>
