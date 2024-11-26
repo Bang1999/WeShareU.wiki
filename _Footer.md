@@ -1,5 +1,1 @@
-- 프로젝트 문서
-- 프로젝트 정책
-- 회의록
-- 멘토링
-- 팀문서
+Welcome STANL2 Final Project Document!😁
