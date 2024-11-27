@@ -2,4 +2,7 @@
 
 🍀 [상세일정계획(WBS).pdf](https://github.com/user-attachments/files/17926999/final_wbs.pdf)
 
-<img width="1155" alt="image" src="https://github.com/user-attachments/assets/a5c42381-ec5b-4038-90f4-e0259d0bc1c6">
+<img width="647" alt="image" src="https://github.com/user-attachments/assets/13b5da66-378c-444d-817c-fa7aaec2ac36">
+
+
+<img width="913" alt="image" src="https://github.com/user-attachments/assets/490e9991-9ee0-46e6-b4f2-792769bbb04a">
