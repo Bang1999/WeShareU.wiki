@@ -1,4 +1,4 @@
 🧱 [모델링 바로가기](https://www.erdcloud.com/d/Sw3Mog6JcpsSg8zwm)
 
-![물리 모델링](https://github.com/user-attachments/assets/58177c8d-6a3d-43ca-a80f-41b8c9c8d369)
+![물리 모델링](https://github.com/user-attachments/assets/3e50ad34-0b46-4a0c-bc58-2ad08cc6482c)
 
