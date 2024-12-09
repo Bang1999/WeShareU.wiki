@@ -78,6 +78,6 @@
 
 <h2>👥 팀 문서</h2>
 <ul>
-    <li><a href="#">Ground Rule</a></li>
+    <li><a href="https://github.com/STANL-2/Final/wiki/Ground-Rule">Ground Rule</a></li>
     <li><a href="#">회고록</a></li>
 </ul>
