@@ -79,5 +79,6 @@
 <h2>👥 팀 문서</h2>
 <ul>
     <li><a href="https://github.com/STANL-2/Final/wiki/Ground-Rule">Ground Rule</a></li>
+    <li><a href="https://github.com/STANL-2/Final/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85">트러블 슈팅</a></li>
     <li><a href="https://github.com/STANL-2/Final/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D">회고록</a></li>
 </ul>
