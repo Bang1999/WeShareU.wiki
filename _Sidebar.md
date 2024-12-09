@@ -13,3 +13,63 @@
         <li><a href="https://github.com/STANL-2/Final/wiki/API-%EB%AC%B8%EC%84%9C">API 문서</a></li>
     </ul>
 </details>
+
+
+<h2>⚙️ 프로젝트 정책</h2>
+<details>
+    <summary>📂 정책 및 규칙</summary>
+    <ul>
+        <li>자바 컨벤션</li>
+        <li>커밋 메시지 컨벤션</li>
+        <li>브랜치 컨벤션</li>
+        <li>백엔드 패키지 컨벤션</li>
+        <li>ISSUE 컨벤션</li>
+        <li>Pull Request 컨벤션</li>
+        <li>DTO 컨벤션</li>
+        <li>Response 컨벤션</li>
+        <li>DB 컨벤션</li>
+    </ul>
+</details>
+
+<h2>📝 회의록</h2>
+<details>
+    <summary>📂 2024년 10월</summary>
+    <ul>
+        <li><a href="#">10월 23일</a></li>
+        <li><a href="#">10월 24일</a></li>
+        <li><a href="#">10월 25일</a></li>
+        <li><a href="#">10월 26일</a></li>
+        <li><a href="#">10월 28일</a></li>
+        <li><a href="#">10월 31일</a></li>
+    </ul>
+</details>
+<details>
+    <summary>📂 2024년 11월</summary>
+    <ul>
+        <li><a href="#">11월 1일</a></li>
+        <li><a href="#">11월 6일</a></li>
+        <li><a href="#">11월 8일</a></li>
+    </ul>
+</details>
+
+<h2>💬 멘토링</h2>
+<details>
+    <summary>📂 2024년 10월</summary>
+    <ul>
+        <li><a href="#">10월 25일</a></li>
+        <li><a href="#">10월 30일</a></li>
+    </ul>
+</details>
+<details>
+    <summary>📂 2024년 11월</summary>
+    <ul>
+        <li><a href="#">11월 7일</a></li>
+        <li><a href="#">11월 22일</a></li>
+    </ul>
+</details>
+
+<h2>👥 팀 문서</h2>
+<ul>
+    <li><a href="#">Ground Rule</a></li>
+    <li><a href="#">회고록</a></li>
+</ul>
