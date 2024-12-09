@@ -19,17 +19,17 @@
 <details>
     <summary>📂 정책 및 규칙</summary>
     <ul>
-        <li>자바 컨벤션</li>
-        <li>커밋 컨벤션</li>
-        <li>브랜치 컨벤션</li>
-        <li>백엔드 패키지 컨벤션</li>
-        <li>ISSUE 컨벤션</li>
-        <li>Pull Request 컨벤션</li>
-        <li>API 컨벤션</li>
-        <li>DTO 컨벤션</li>
-        <li>Response 컨벤션</li>
-        <li>DB 컨벤션</li>
-        <li>Entity 컨벤션</li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/%EC%9E%90%EB%B0%94-%EC%BB%A8%EB%B2%A4%EC%85%98">자바 컨벤션</li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98">커밋 컨벤션</li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%BB%A8%EB%B2%A4%EC%85%98">브랜치 컨벤션</li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0">백엔드 패키지 구조</li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/ISSUE-%EC%BB%A8%EB%B2%A4%EC%85%98">ISSUE 컨벤션</li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/Pull-Request-%EC%BB%A8%EB%B2%A4%EC%85%98">Pull Request 컨벤션</li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/API-%EC%BB%A8%EB%B2%A4%EC%85%98">API 컨벤션</li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/DTO-%EC%BB%A8%EB%B2%A4%EC%85%98">DTO 컨벤션</li>
+        <li><a href="#">Response 컨벤션</li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/DB-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EC%BB%A8%EB%B2%A4%EC%85%98">DB 네이밍 컨벤션</li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/Entity-%EC%BB%A8%EB%B2%A4%EC%85%98">Entity 컨벤션</li>
     </ul>
 </details>
 
@@ -37,28 +37,28 @@
 <details>
     <summary>📂 2024년 10월</summary>
     <ul>
-        <li><a href="#">10월 23일</a></li>
-        <li><a href="#">10월 24일</a></li>
-        <li><a href="#">10월 25일</a></li>
-        <li><a href="#">10월 26일</a></li>
-        <li><a href="#">10월 28일</a></li>
-        <li><a href="#">10월 31일</a></li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/10%EC%9B%94-23%EC%9D%BC">10월 23일</a></li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/10%EC%9B%94-24%EC%9D%BC">10월 24일</a></li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/10%EC%9B%94-25%EC%9D%BC">10월 25일</a></li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/10%EC%9B%94-26%EC%9D%BC">10월 26일</a></li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/10%EC%9B%94-28%EC%9D%BC">10월 28일</a></li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/10%EC%9B%94-31%EC%9D%BC">10월 31일</a></li>
     </ul>
 </details>
 <details>
     <summary>📂 2024년 11월</summary>
     <ul>
-        <li><a href="#">11월 1일</a></li>
-        <li><a href="#">11월 6일</a></li>
-        <li><a href="#">11월 8일</a></li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/11%EC%9B%94-01%EC%9D%BC">11월 1일</a></li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/11%EC%9B%94-06%EC%9D%BC">11월 6일</a></li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/11%EC%9B%94-08%EC%9D%BC">11월 8일</a></li>
     </ul>
 </details>
 <details>
     <summary>📂 2024년 12월</summary>
     <ul>
-        <li><a href="#">12월 2일</a></li>
-        <li><a href="#">12월 6일</a></li>
-        <li><a href="#">12월 9일</a></li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/12%EC%9B%94-02%EC%9D%BC">12월 2일</a></li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/12%EC%9B%94-06%EC%9D%BC">12월 6일</a></li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/12%EC%9B%94-09%EC%9D%BC">12월 9일</a></li>
     </ul>
 </details>
 
@@ -66,13 +66,13 @@
 <details>
     <summary>📂 멘토링 문서</summary>
     <ul>
-        <li><a href="#">10월 25일</a></li>
-        <li><a href="#">10월 30일</a></li>
-        <li><a href="#">11월 07일</a></li>
-        <li><a href="#">11월 22일</a></li>
-        <li><a href="#">11월 28일</a></li>
-        <li><a href="#">12월 04일</a></li>
-        <li><a href="#">12월 10일</a></li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/2024%EB%85%84-10%EC%9B%94-25%EC%9D%BC">10월 25일</a></li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/2024%EB%85%84-10%EC%9B%94-30%EC%9D%BC">10월 30일</a></li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/2024%EB%85%84-11%EC%9B%94-07%EC%9D%BC">11월 07일</a></li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/2024%EB%85%84-11%EC%9B%94-22%EC%9D%BC">11월 22일</a></li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/2024%EB%85%84-11%EC%9B%94-28%EC%9D%BC">11월 28일</a></li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/2024%EB%85%84-12%EC%9B%94-04%EC%9D%BC">12월 04일</a></li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/2024%EB%85%84-12%EC%9B%94-10%EC%9D%BC">12월 10일</a></li>
     </ul>
 </details>
 
