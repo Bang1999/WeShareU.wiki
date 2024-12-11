@@ -1,20 +1,8 @@
 ## DTO 어노테이션
-
-@Noarg
-
-@Allarg
-
-@Getter
-
-@Setter
-
-@Tostring
-
-Entity 어노테이션
-
-Entity
-
-Table()
+- @NoArgsConstructor
+- @AllArgsConstructor
+- @Getter
+- @Setter
 
 예시
 ```
