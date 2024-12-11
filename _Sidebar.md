@@ -36,9 +36,9 @@
     </ul>
 </details>
 
-<h2>🏷️ 보고서</h2>
+<h2>🏷️ 제출용</h2>
 <details>
-    <summary>📂 주요 문서</summary>
+    <summary>📂 보고서</summary>
     <ul>
         <li><a href="https://github.com/STANL-2/Final/wiki/%EC%88%98%ED%96%89-%EA%B3%84%ED%9A%8D%EC%84%9C">중간 보고서</a></li>
     </ul>
