@@ -27,7 +27,7 @@
         <li><a href="https://github.com/STANL-2/Final/wiki/Pull-Request-%EC%BB%A8%EB%B2%A4%EC%85%98">Pull Request 컨벤션</li>
         <li><a href="https://github.com/STANL-2/Final/wiki/API-%EC%BB%A8%EB%B2%A4%EC%85%98">API 컨벤션</li>
         <li><a href="https://github.com/STANL-2/Final/wiki/DTO-%EC%BB%A8%EB%B2%A4%EC%85%98">DTO 컨벤션</li>
-        <li><a href="#">Response 컨벤션</li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/Response-%EC%BB%A8%EB%B2%A4%EC%85%98">Response 컨벤션</li>
         <li><a href="https://github.com/STANL-2/Final/wiki/Response-%EC%BB%A8%EB%B2%A4%EC%85%98">DB 네이밍 컨벤션</li>
         <li><a href="https://github.com/STANL-2/Final/wiki/Entity-%EC%BB%A8%EB%B2%A4%EC%85%98">Entity 컨벤션</li>
     </ul>
