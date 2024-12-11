@@ -1,4 +1,4 @@
-## DTO 어노테이션
+## 어노테이션
 - @NoArgsConstructor
 - @AllArgsConstructor
 - @Getter
