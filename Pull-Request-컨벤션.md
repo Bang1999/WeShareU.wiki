@@ -1,4 +1,4 @@
-# pull_request_template.md
+## pull_request_template.md
 ```
 ---
 name: 기능 개발 이슈
