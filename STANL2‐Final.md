@@ -9,6 +9,8 @@
 | 기우석 | 김민석 | 방동호 | 송의혁 | 유혜진 | 이도현 |
 | [<img src="https://img.shields.io/badge/Github-Link-181717?logo=Github">](https://github.com/woosuk1) <br>| [<img src="https://img.shields.io/badge/Github-Link-181717?logo=Github">](https://github.com/minseokkim6823) <br>|[<img src="https://img.shields.io/badge/Github-Link-181717?logo=Github">](https://github.com/Bang1999) <br>| [<img src="https://img.shields.io/badge/Github-Link-181717?logo=Github">](https://github.com/euihyeok-song) <br>| [<img src="https://img.shields.io/badge/Github-Link-181717?logo=Github">](https://github.com/yuhyejin) <br>| [<img src="https://img.shields.io/badge/Github-Link-181717?logo=Github">](https://github.com/mentor) <br> |
 
+----
+
 ## 팜플렛
 
 ![002](https://github.com/user-attachments/assets/29e91f29-7f41-42ad-abf9-b3c5cbf108d9)
