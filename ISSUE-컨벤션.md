@@ -1,4 +1,4 @@
-# feature_request.md
+## feature_request.md
 ```
 ---
 name: Feature request
@@ -26,7 +26,7 @@ assignees: ''
 Add any other context or screenshots about the feature request here.
 ```
 
-# bug_report.md
+## bug_report.md
 ```
 ---
 name: Bug report
