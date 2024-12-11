@@ -41,6 +41,7 @@
     <summary>📂 보고서</summary>
     <ul>
         <li><a href="https://github.com/STANL-2/Final/wiki/%EC%88%98%ED%96%89-%EA%B3%84%ED%9A%8D%EC%84%9C">중간 보고서</a></li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/%EC%B5%9C%EC%A2%85-%EB%B3%B4%EA%B3%A0%EC%84%9C">최종 보고서</a></li>
     </ul>
 </details>
 
