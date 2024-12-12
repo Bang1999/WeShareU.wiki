@@ -73,6 +73,7 @@
         <li><a href="https://github.com/STANL-2/Final/wiki/12%EC%9B%94-02%EC%9D%BC">12월 2일</a></li>
         <li><a href="https://github.com/STANL-2/Final/wiki/12%EC%9B%94-06%EC%9D%BC">12월 6일</a></li>
         <li><a href="https://github.com/STANL-2/Final/wiki/12%EC%9B%94-09%EC%9D%BC">12월 9일</a></li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/12%EC%9B%94-10%EC%9D%BC">12월 10일</a></li>
     </ul>
 </details>
 
