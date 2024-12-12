@@ -12,6 +12,7 @@
         <li><a href="https://github.com/STANL-2/Final/wiki/%F0%9F%8E%A8-%ED%99%94%EB%A9%B4%EC%84%A4%EA%B3%84%EC%84%9C">화면설계서</a></li>
         <li><a href="https://github.com/STANL-2/Final/wiki/API-%EB%AC%B8%EC%84%9C">API 문서</a></li>
         <li><a href="https://github.com/STANL-2/Final/wiki/%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84-%EB%AC%B8%EC%84%9C">화면 설계 문서</a></li>
+        <li><a href="https://github.com/STANL-2/Final/wiki/CI-CD-%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8">CI/CD 파이프라인</a></li>
         <li><a href="https://github.com/STANL-2/Final/wiki/%EA%B6%8C%ED%95%9C%EB%B3%84-%EC%82%AC%EC%9D%B4%EB%93%9C%EB%B0%94-%EB%AC%B8%EC%84%9C">권한별 사이드바 문서</a></li>
         <li><a href="https://github.com/STANL-2/Final/wiki/Burp-Suite-%ED%85%8C%EC%8A%A4%ED%8A%B8">Burp Suite 테스트</a></li>
     </ul>
